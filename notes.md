@@ -1,0 +1,1 @@
+Changed the commands the user can call using the script and the variable name file to noteFile 
